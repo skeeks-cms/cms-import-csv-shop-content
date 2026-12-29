@@ -156,7 +156,7 @@ class ImportCsvShopContentHandler extends ImportCsvContentHandler
         ]);
         echo $form->field($this, 'titles_row_number');
 
-        if ($this->content_id && $this->rootFilePath && file_exists($this->rootFilePath)) {
+        if ($this->content_id && $this->filePathError() === null && $this->rootFilePath && file_exists($this->rootFilePath)) {
             echo $form->field($this, 'matching')->widget(
                 \skeeks\cms\importCsv\widgets\MatchingInput::className(),
                 [

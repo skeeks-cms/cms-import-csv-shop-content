@@ -17,7 +17,7 @@
 		}
 	],
 	"require": {
-		"skeeks/cms-import-csv": "^2.0 || dev-master",
+		"skeeks/cms-import-csv": "^2.1.2.2 || dev-master",
 		"skeeks/cms-import-csv-content": "^2.0 || dev-master",
 		"skeeks/cms-shop": "^3.0 || dev-master"
 	},

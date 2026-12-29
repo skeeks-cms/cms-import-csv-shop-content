@@ -144,7 +144,7 @@ class ImportCsvShopStoreProductHandler extends ImportCsvHandler
             'data-form-reload' => 'true',
         ]);
 
-        if ($this->shop_store_id && $this->rootFilePath && file_exists($this->rootFilePath)) {
+        if ($this->shop_store_id && $this->filePathError() === null && $this->rootFilePath && file_exists($this->rootFilePath)) {
             echo $form->field($this, 'matching')->widget(
                 \skeeks\cms\importCsv\widgets\MatchingInput::className(),
                 [
